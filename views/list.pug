@@ -1,0 +1,12 @@
+html
+  head
+    title Character list
+  body
+    h1 Character list
+    a(href="/new") New character
+    if characters.length > 0
+      ul
+        each character in characters
+          li #{character.name} - #{character.job}, weapon: #{character.weapon}, level: #{character.level}
+    else
+      p There are no characters
